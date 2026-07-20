@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Passionate backend developer focused on creating scalable applications, Discord bots, and modern systems.
+  Professional Discord Bot Developer specialized in JavaScript, automation tools, and scalable backend systems.
 </p>
 
 <p align="center">
@@ -39,6 +39,6 @@
 
 <div align="center">
 
-*"Code is temporary. Quality is permanent."*
+*"Clean code. Smart solutions. Real results."*
 
 </div>
