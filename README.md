@@ -41,7 +41,7 @@
 ## 💻 Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,discordjs,python,react,nextjs,tailwind" />
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,discordjs,python," />
 </p>
 
 <p align="center">
