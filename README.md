@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Lucca 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=8A2BE2&center=true&vCenter=true&width=500&lines=Backend+Developer;Discord.js+Developer;TypeScript+%7C+Python;Building+Modern+Applications" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=1E90FF&center=true&vCenter=true&width=500&lines=Backend+Developer;Discord.js+Developer;JavaScript+%7C+Python;Building+Modern+Applications" alt="Typing SVG" />
 </p>
 
 <p align="center">
