@@ -23,7 +23,7 @@
 
 <div align="center">
 
-`TypeScript` · `Discord.js` · `PostgreSQL`
+`TypeScript` · `Discord.js` · `MongoDB` . `Prisma`
 
 </div>
 
