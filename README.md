@@ -32,7 +32,7 @@
 ## 💻 Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,python,js,discordjs,npm,ruby" />
+  <img src="https://skillicons.dev/icons?i=ts,python,js,discordjs,npm,ruby,pnpm" />
 </p>
 
 <br/>
