@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.com/users/1452746886225334347">
+  <a href="https://discord.com/users/1563405330585485343">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
   </a>
   <a href="https://instagram.com/l3kaa_py">
